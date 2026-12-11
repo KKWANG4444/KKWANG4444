@@ -17,7 +17,7 @@
   <p>
     <a href="README.md">中文</a> ·
     <a href="README_EN.md">English</a> ·
-    <a href="https://aifast.apifox.cn/">API 文档</a> ·
+    <a href="https://docs.aifast.hk/?utm_source=github&utm_medium=profile&utm_campaign=integration-guide&utm_content=hero-docs">开发者文档</a> ·
     <a href="https://gitee.com/kkwwww4444">Gitee 国内镜像</a> ·
     <a href="https://docs.aifast.hk/start/?utm_source=github&utm_medium=profile&utm_campaign=developer_acquisition&utm_content=hero-start">按需求开始接入</a> ·
     <a href="https://docs.aifast.hk/model-check/?utm_source=github&utm_medium=profile&utm_campaign=model-check&utm_content=hero-model-check">免费检测现有接口</a>
@@ -162,9 +162,16 @@ print(response.choices[0].message.content)
 - 官网：[www.aifast.hk](https://www.aifast.hk/?utm_source=github&utm_medium=profile&utm_campaign=integration-guide&utm_content=official-website)
 - 模型与价格：[www.aifast.hk/pricing](https://www.aifast.hk/pricing?utm_source=github&utm_medium=profile&utm_campaign=integration-guide&utm_content=official-pricing)
 - 注册：[www.aifast.hk/register](https://www.aifast.hk/register?channel=c_zfxp7cp4&utm_source=github&utm_medium=profile&utm_campaign=developer_acquisition&utm_content=profile-official-register)
-- API 文档：[aifast.apifox.cn](https://aifast.apifox.cn/)
 - 开发者文档：[docs.aifast.hk](https://docs.aifast.hk/)
 - Telegram 社群：[加入用户交流群](https://t.me/+WYrmge-lYRFhOTFl)
+
+## 双站选型与月度订阅入口（HK 按量多模型 / Link 月度订阅）
+
+| 站点 / 仓库 | 适用场景 | 直达入口 |
+|:---|:---|:---|
+| AI快站（`.hk` 按量中转） | 500+ 国内外大模型按量计费、国内直连、企业发票、在线模型检测 | [www.aifast.hk](https://www.aifast.hk/?utm_source=github&utm_medium=profile&utm_campaign=integration-guide&utm_content=dual-hk) · [docs.aifast.hk](https://docs.aifast.hk/?utm_source=github&utm_medium=profile&utm_campaign=integration-guide&utm_content=dual-hk-docs) |
+| AIFast Link（`.link` 订阅直连） | GPT / Claude Max 月度订阅与按量钱包、Claude Code / Codex 稳定直连 | [www.aifast.link](https://www.aifast.link/?utm_source=github&utm_medium=profile&utm_campaign=link_acquisition&utm_content=dual-link) · [docs.aifast.link](https://docs.aifast.link/?utm_source=github&utm_medium=profile&utm_campaign=link_acquisition&utm_content=dual-link-docs) |
+| Claude Code / Codex / Cursor 直连枢纽 | 多工具接入模板、CC Switch / OpenCode / Cline 配置与 `llms.txt` | [GitHub Pages 教程枢纽](https://kkwang4444.github.io/claude-code-codex-cursor-api-guide/) · [Link 接入与成本计算示例仓](https://github.com/KKWANG4444/aifast-link-api-examples) |
 
 ---
 
